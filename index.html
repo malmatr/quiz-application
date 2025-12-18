@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div id="question-container" class="hide">
+        <div id="question">Question</div>
+        <div id="answer-buttons" class="btn-grid">
+          <!-- Answer buttons are injected here by JavaScript -->
+        </div>
+      </div>
+      <div class="controls">
+        <button id="start-btn" class="start-btn btn">Start</button>
+        <button id="next-btn" class="next-btn btn hide">Next</button>
+      </div>
+    </div>
+
+    <!-- Optional side links (from CodePen demo) -->
+    <div class="side-links">
+      <a
+        href="https://www.youtube.com/c/WebDevSimplified"
+        target="_blank"
+        class="side-link side-link-youtube"
+      >
+        <span class="side-link-icon">▶</span>
+        <span class="side-link-text">YouTube</span>
+      </a>
+
+      <a
+        href="https://github.com/WebDevSimplified"
+        target="_blank"
+        class="side-link side-link-github"
+      >
+        <span class="side-link-icon">🐙</span>
+        <span class="side-link-text">GitHub</span>
+      </a>
+
+      <a
+        href="https://twitter.com/DevSimplified"
+        target="_blank"
+        class="side-link side-link-twitter"
+      >
+        <span class="side-link-icon">🐦</span>
+        <span class="side-link-text">Twitter</span>
+      </a>
+    </div>
+  </body>
+</html>
